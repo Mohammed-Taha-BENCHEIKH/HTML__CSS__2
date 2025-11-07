@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>email</title>
+</head>
+<body>
+  <div>
+    <h1>email</h1>
+    <form action="" method="post">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="text" required placeholder="user-name@example.com"
+      pattern="^[a-zA-Z0-9]{0,30}@[a-z0-9]{0,30}.[a-z]{0,10}$"><br><br>
+      <label for="password">password</label>
+      <input class="a" id="password" name="password" type="text" required pattern="^(?=.*[a-z])(?=.*[A-Z])(\S)(?=.*\d){8,30}$">
+      <label for="text">dasda</label>
+      <input class="a" type="text" id="text" name="text" pattern="^\S{2;30}$">
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+  </div>
+</body>
+
+</html>

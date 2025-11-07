@@ -1,0 +1,14 @@
+body {
+  justify-content: left;
+  height: 100vh;
+}
+
+.exp {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.pow {
+  font-size: 30px;
+  vertical-align: super;
+}

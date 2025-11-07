@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon premier formulaire HTML5</title>
+</head>
+
+<body>
+  <div style="width: fit-content; margin: auto;">
+    <header style="text-align: center;">
+      <h1>Mon premier formulaire HTML5</h1>
+    </header>
+
+    <form action="tel.phone.php" method="post">
+      <fieldset>
+        <legend>Vos données personnelles</legend>
+
+        <label for="fname">Nom :</label>
+        <input type="text" id="fname" name="fname" placeholder="Votre nom" required><br><br>
+
+        <label for="lname">Prénom :</label>
+        <input type="text" id="lname" name="lname" placeholder="Votre prénom" required><br><br>
+
+        <label for="anniv">Date de naissance :</label>
+        <input type="date" id="anniv" name="anniv" required><br><br>
+
+        <fieldset>
+          <legend>Lieu de naissance</legend>
+          <input type="radio" id="seine1" name="lieu" value="seine-saint-denis" checked>
+          <label for="seine1">Seine-Saint-Denis</label>
+          <input type="radio" id="seine2" name="lieu" value="reste-du-monde">
+          <label for="seine2">Reste du monde</label>
+        </fieldset><br>
+
+        <fieldset>
+          <legend>Option NSI au bac</legend>
+          <input type="radio" id="oui" name="option" value="oui" checked>
+          <label for="oui">Oui</label>
+          <input type="radio" id="non" name="option" value="non">
+          <label for="non">Non</label>
+        </fieldset><br>
+
+        <label for="adresse_postale">Adresse postale :</label><br>
+        <textarea id="adresse_postale" name="adresse_postale" placeholder="Votre adresse" rows="3" cols="30"></textarea><br><br>
+
+        <label for="code_postal">Code postal :</label>
+        <input type="text" id="code_postal" name="code_postal" placeholder="93000" pattern="[0-9]{5}"><br><br>
+
+        <label for="email">Adresse électronique :</label>
+        <input type="email" id="email" name="email" placeholder="Votre email" required><br><br>
+
+        <label for="web">Page web personnelle :</label>
+        <input type="url" id="web" name="web" placeholder="https://exemple.com"><br><br>
+
+        <label for="phone">Téléphone portable :</label>
+        <input type="tel" id="phone" name="phone" placeholder="06########"
+               pattern="^(\+212|0)[5-7][0-9]{8}$" required><br><br>
+
+        <label for="semestre">Semestre :</label>
+        <select name="semestre" id="semestre">
+          <option value="1">S1</option>
+          <option value="2">S2</option>
+          <option value="3">S3</option>
+          <option value="4">S4</option>
+          <option value="5">S5</option>
+          <option value="6">S6</option>
+        </select><br><br>
+
+        <label for="niveau">Niveau en HTML :</label>
+        <input type="range" id="niveau" name="niveau" min="0" max="100" value="70"><br><br>
+
+        <fieldset>
+          <legend>Connaissances</legend>
+          <input type="checkbox" id="html" name="connaissance" value="HTML" checked>
+          <label for="html">HTML</label>
+          <input type="checkbox" id="css" name="connaissance" value="CSS">
+          <label for="css">CSS</label>
+          <input type="checkbox" id="formulaires" name="connaissance" value="Formulaires">
+          <label for="formulaires">Formulaires</label>
+          <input type="checkbox" id="js" name="connaissance" value="JavaScript">
+          <label for="js">JavaScript</label>
+        </fieldset><br>
+
+        <button type="submit">Envoyer</button>
+        <button type="reset">Réinitialiser</button>
+      </fieldset>
+    </form>
+
+    <footer style="text-align: center; margin-top: 20px;">
+      Formulaire réalisé dans le cadre du cours de développement web.
+    </footer>
+  </div>
+</body>
+
+</html>

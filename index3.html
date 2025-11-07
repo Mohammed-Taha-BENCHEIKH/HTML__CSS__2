@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            height: 120px;
+            margin: 0 auto;
+        }
+
+        td,
+        th {
+            border: 1px solid rgba(126, 116, 116, 0.964);
+        }
+
+        td,
+        th {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <caption align="top">
+            <h2>Liste des utilisateurs</h2>
+        </caption>
+        <tr style="background-color: #f5f5f5;">
+            <th>ID</th>
+            <th>Nom </th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Actions</th>
+        </tr>
+        <tr>
+            <td> 1 </td>
+            <td> El Amrani</td>
+            <td> sanaa@gmail.com </td>
+            <td> Formateur </td>
+            <td>
+                <button
+                    style="color: #0a7a3a; background:#eaf8f0 ; border:#eaf8f0 ; border-radius: 10px; padding: 6px 10px;">
+                    Voir </button>
+                <button
+                    style="color: #8a600b; background:#fff7e6 ; border:#fff7e6 ; border-radius: 10px; padding: 6px 10px;">
+                    Modifier </button>
+                <form action="/submit.php" method="get">
+                    <input type="hidden" value="1" name="UserID">
+                    <button
+                        style="color: #9a1d1d; background-color: #fdecea; border: #fff7e6; border-radius: 10px; padding: 6px 10px;">Supprimer
+                    </button>
+                </form>
+            </td>
+        </tr>
+        <tr>
+            <td> 2 </td>
+            <td> Bennani</td>
+            <td> youssef@gmail.com</td>
+            <td> Stagiaire</td>
+            <td>
+                <button
+                    style="color:  #0a7a3a; background:#eaf8f0 ; border:#eaf8f0 ; border-radius: 10px; padding: 6px 10px;">
+                    Voir </button>
+                <button
+                    style="color: #8a600b; background:#fff7e6 ; border:#fff7e6 ; border-radius: 10px; padding: 6px 10px;">
+                    Modifier </button>
+                <form action="/submit.php" method="get">
+                    <input type="hidden" value="2" name="UserID">
+                    <button
+                        style="color: #9a1d1d; background-color: #fdecea; border: #fff7e6; border-radius: 10px; padding: 6px 10px;">
+                        Supprimer </button>
+                </form>
+            </td>
+        </tr>
+    </table><br>
+    <form action="control.php" method="post">
+        <label for="fname">Nom:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Prénom:</label><br>
+        <input type="text" id="lname" name="lname"><br>
+        <label for="name">Sexe:</label>
+        <input type="radio" id="mas" name="sexe" value="Masculin">
+        <label for="mas">Masculin</label>
+        <input type="radio" id="fem" name="sexe" value="Féminin" checked>
+        <label for="fem">Féminin</label><br><br>
+        <input type="checkbox" id="vehicule1" name="vehicule1" value="velo">
+        <label for="vehicule1">j'ai un vélo</label>
+        <input type="checkbox" id="vehicule2" name="vehicule2" value="voiture">
+        <label for="vehicule2">J'ai une voiture</label><br>
+        <input type="checkbox" id="vehicule3" name="vehicule3" value="bateau"><br><br>
+        <label for="vehicule3">J'ai un bateau</label>
+        <label for="anniv">Anniversaire :</label>
+        <input type="date" id="anniv" name="anniv"><br>
+        <label for="rdv">Séléctionner une heure :</label>
+        <input type="time" id="rdv" name="rdv"><br>
+        <label for="anni">Anniversaire (date et heure) :</label>
+        <input type="datetime-local" id="anni" name="anni"><br><br>
+        <label for="volume">Volume:</label>
+        <input type="range" id="volume" name="volume" min="0" max="100" value="50"><br><br>
+        <label for="favColor">Pick a color:</label>
+        <input type="color" id="favColor" name="favColor" value="#0000ff"><br><br>
+        <input type="submit" value="Envoyer"
+            style="background-color:rgb(77, 179, 77); color:aliceblue; border:rgb(131, 170, 131) ">
+        <input type="reset" value="Réinitialiser"
+            style="background-color:rgb(230, 73, 73); color:aliceblue; border: rgb(216, 140, 140)">
+        <lable for="langage">select an laungage of the programme</lable>
+    </form>
+</body>
+
+</html>

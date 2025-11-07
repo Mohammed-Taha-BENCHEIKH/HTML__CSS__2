@@ -1,0 +1,62 @@
+.prime{
+    color:#004c12 ;
+    background: #72c178;
+    border:5px #03b40c solid;
+    padding: 50px 50px 50px 50px ;
+    font-size: 150%;
+    text-align: center;
+    margin:50px 50px 50px 50px;
+    border-radius: 10px;
+
+}
+.secend{
+    color: #690505;
+    background: #a05454;
+    border:5px #f61f1f solid;
+    padding: 50px 50px 50px 50px ;
+    font-size: 150%;
+    text-align: center;
+    margin:50px 50px 50px 50px;
+    border-radius: 20px;
+}
+.thired{
+    color: #706f14;
+    background: #c4e11c;
+    border:5px #6e8524 solid;
+    padding: 50px 50px 50px 50px ;
+    font-size: 150%;
+    text-align: center;
+    margin:50px 50px 50px 50px;
+    border-radius: 25px;
+}
+.info{
+    color: #08423c;
+    background: #77adc6;
+    border:5px #38868d solid;
+    padding: 50px 50px 50px 50px ;
+    font-size: 150%;
+    text-align: center;
+    margin:50px 50px 50px 50px;
+    border-radius: 50px;
+}
+.five{
+    color: #2e2a2a;
+    background: #f5fcf6;
+    border:5px #78827b solid;
+    padding: 50px 50px 50px 50px ;
+    font-size: 150%;
+    text-align: center;
+    margin:50px 50px 50px 50px;
+    border-radius: 50px;
+}
+.nine{
+    color: #000000;
+    background: #68726c;
+    border:5px #525653 solid;
+    padding: 50px 50px 50px 50px ;
+    font-size: 150%;
+    text-align: center;
+    margin:50px 50px 50px 50px;
+    border-radius: 50px;
+
+}

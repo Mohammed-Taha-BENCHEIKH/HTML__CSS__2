@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            height: 270px;
+        }
+
+        td,
+        th {
+            border: 1px
+        }
+    </style>
+</head>
+
+<body>
+    <form action="action_page.php" method="post">
+        <label for="fname">first name</label>
+        <input type="text" id="fname" placeholder="you can type here your first name" required>
+        <br><br>
+        <label for="lname">last name</label>
+        <input type="text" id="lname" placeholder="type here your last name" required>
+        <br>
+        <textarea name="" id="" placeholder="typ"></textarea><br><br>
+        <input type="submit" value="send">
+        <input type="reset" value="reset">
+    </form>
+    <table border="1">
+        <caption align="top">liste des utilisateurs</caption>
+        <tr>
+            <th>ID</th>
+            <th>nom</th>
+            <th>email</th>
+            <th>role</th>
+            <th>action</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>El amrani</td>
+            <td>sanaa@example.com</td>
+            <td>formateur</td>
+            <td><button type="button">voir</button></td>
+            <td><button type="submit">modifer</button></td>
+            <td><button type="reset">supprimer</button></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>bennani</td>
+            <td>youssef@example.com</td>
+            <td>stagiaire</td>
+            <td><button type="button">voir</button></td>
+            <td><button type="submit">modifer</button></td>
+            <td><button type="reset">supprimer</button></td>
+        </tr>
+    </table>
+</body>
+
+</html>

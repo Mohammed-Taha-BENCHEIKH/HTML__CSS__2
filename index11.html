@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style5.css">
+</head>
+
+<body>
+  <header>
+    <h1> Digital club </h1>
+  </header>
+  les champs dune sont obligatoire
+  <form action="tel.phone.php" method="post">
+    <fieldset>
+      <legend>noveau club</legend>
+      <label for="fname">Nom <span class="star">*</span> </label>
+      <input type="text" id="fname" name="fname" pattern="^[A-Z][a-zA-Z\-]{1,}$"><br><br>
+      <label for="text">description<span class="star">*</span></label><br>
+      <textarea id="text" name="text"></textarea><br><br>
+      <label for="name">equipe</label><br>
+      <input type="radio" id="mas" name="color" value="rouge">
+      <label for="mas"> rouge</label><br>
+      <input type="radio" id="fem" name="color" value="jaune">
+      <label for="fem">jaune</label><br>
+      <input type="radio" id="col1" name="color" value="blue">
+      <label for="col1">bleu</label><br><br>
+      <label for="anniv">annive</label><br>
+      <input type="date" id="anniv" name="anniv" required><br><br>
+      <button type="submit">Envoyer</button>
+      <button type="reset">Réinitialiser</button>
+    </fieldset>
+  </form>
+</body>
+
+</html>
